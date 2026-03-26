@@ -1,0 +1,11 @@
+IMG_SIZE = 64
+SEQUENCE_LENGTH = 16
+
+BATCH_SIZE = 4
+EPOCHS = 10
+LR = 0.0001
+
+DEVICE = "cpu"  # change to "cpu" if no GPU
+VOCAB_SIZE = 5000
+EMBED_DIM = 128
+MAX_LEN = 15
